@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostafa Mohamed portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--land:light-dark(#fbfbf2,#0d1c24);--sea:light-dark(#bfe3ee,#123441);--ink:light-dark(#13242e,#e8f1ec);--soft:light-dark(#4b5d66,#a9bcc4);--brown:light-dark(#a8551b,#d9894c);--mag:light-dark(#d6127e,#ff4fa7);--card:light-dark(#ffffff,#132a35);--line:light-dark(#d9dccf,#234553)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--land);color:var(--ink);font:16px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:66ch;font-size:17px;margin:0 0 32px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:var(--sea);color:var(--ink);margin:0 6px 6px 0}
+.priv{align-self:flex-start;background:transparent;border:1.5px solid var(--brown);color:var(--brown)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px);overflow-x:auto}
+nav b{font-weight:800;margin-right:auto;white-space:nowrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;padding:10px 0}
+nav a:hover{color:var(--mag)}
+</style>
+<nav><div class="wrap"><b>Mostafa Mohamed</b><a href="#work">Work</a><a href="#data">Data</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:var(--sea);position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.role{font-size:clamp(20px,2.4vw,26px);font-weight:600;color:var(--brown);margin:14px 0 18px}
+.hero p{max-width:52ch;margin:0 0 24px;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;font-weight:700;text-decoration:none;background:var(--ink);color:var(--land)}
+.btn.alt{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+.map{width:100%;height:auto;display:block}
+.map text{font:600 13px Overpass,sans-serif;fill:var(--ink)}
+.map .big{font-weight:800;font-size:15px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <h1>Mostafa Mohamed</h1>
+   <div class="role">Backend Python Developer · Data Analyst</div>
+   <p>I build backend systems that collect, clean and move data reliably, then turn it into reports people act on. Currently at Sijil Acc in Riyadh, working on data for 400,000+ Saudi companies and 400,000+ tenders.</p>
+   <div class="btns"><a class="btn" href="#work">See my work</a><a class="btn alt" href="https://www.linkedin.com/in/mostafa-mohamed-561633276">LinkedIn</a><a class="btn alt" href="https://github.com/Moelswhikhy22">GitHub</a></div>
+  </div>
+  <svg class="map" viewBox="0 0 600 440" role="img" aria-label="Route map of a data pipeline: sources flow through scrapers and OCR into PostgreSQL, then through workers to WhatsApp alerts, Excel and dashboards">
+   <rect x="0" y="0" width="600" height="440" rx="18" fill="var(--land)"/>
+   <g fill="none" stroke="var(--brown)" stroke-opacity=".28" stroke-width="1.4">
+    <path d="M-10 90 C120 40 220 130 340 80 S540 30 620 70"/>
+    <path d="M-10 130 C130 80 220 170 350 120 S540 70 620 110"/>
+    <path d="M-10 330 C120 300 250 380 380 340 S540 300 620 330"/>
+    <path d="M-10 370 C130 340 250 420 380 380 S540 340 620 370"/>
+    <ellipse cx="460" cy="230" rx="110" ry="60"/><ellipse cx="460" cy="230" rx="70" ry="36"/><ellipse cx="460" cy="230" rx="32" ry="16"/>
+   </g>
+   <path d="M60 110 L170 110 Q200 110 200 140 L200 200 Q200 220 230 220 L330 220" fill="none" stroke="var(--mag)" stroke-width="8" stroke-linecap="round"/>
+   <path d="M60 330 L170 330 Q200 330 200 300 L200 240 Q200 220 230 220" fill="none" stroke="var(--mag)" stroke-width="8" stroke-linecap="round"/>
+   <path d="M330 220 L400 220 Q430 220 430 190 L430 130 Q430 110 460 110 L545 110" fill="none" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/>
+   <path d="M400 220 L545 220" fill="none" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/>
+   <path d="M400 220 Q430 220 430 250 L430 310 Q430 330 460 330 L545 330" fill="none" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/>
+   <g stroke="var(--ink)" stroke-width="4" fill="var(--land)">
+    <circle cx="60" cy="110" r="11"/><circle cx="60" cy="330" r="11"/><circle cx="200" cy="170" r="9"/><circle cx="200" cy="270" r="9"/>
+    <circle cx="545" cy="110" r="11"/><circle cx="545" cy="220" r="11"/><circle cx="545" cy="330" r="11"/>
+   </g>
+   <rect x="300" y="196" width="80" height="48" rx="10" fill="var(--ink)"/>
+   <text x="340" y="225" text-anchor="middle" style="fill:var(--land)" class="big">Postgres</text>
+   <text x="40" y="88" class="big">20+ websites</text>
+   <text x="40" y="362" class="big">PDFs &amp; scans</text>
+   <text x="214" y="174">Playwright</text>
+   <text x="214" y="274">OCR · 98%</text>
+   <text x="312" y="268">FastAPI · workers</text>
+   <text x="560" y="96" text-anchor="end" class="big">WhatsApp alerts</text>
+   <text x="560" y="206" text-anchor="end" class="big">Excel</text>
+   <text x="560" y="362" text-anchor="end" class="big">Dashboards</text>
+  </svg>
+ </div>
+</header>
+
+<style>
+.nums{background:var(--ink);color:var(--land)}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.nums b{display:block;font-size:clamp(34px,4.6vw,52px);font-weight:800;line-height:1;color:var(--sea)}
+.nums span{font-size:15px}
+@media(max-width:720px){.nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="nums band" aria-label="Key numbers">
+ <div class="wrap">
+  <div><b>400K+</b><span>Saudi companies collected and structured</span></div>
+  <div><b>400K+</b><span>tenders kept current from official sources</span></div>
+  <div><b>20+</b><span>websites watched, with WhatsApp and email alerts</span></div>
+  <div><b>98%</b><span>accuracy on Arabic-Indic digits from bank statements</span></div>
+ </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.card h3{font-size:22px;margin:4px 0 10px}
+.card p{margin:0 0 12px;color:var(--soft)}
+.card ul{margin:0 0 16px;padding-left:18px}
+.card li{margin-bottom:4px}
+.card .meta{margin-top:auto}
+.card a.more{font-weight:700;color:var(--mag);text-decoration:none}
+.card.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;border:2px solid var(--ink)}
+.card.feat h3{font-size:28px}
+@media(max-width:820px){.card.feat{grid-template-columns:1fr}}
+.note{font-size:14px;color:var(--soft);margin:-16px 0 28px}
+</style>
+<section id="work" class="band">
+ <div class="wrap">
+  <h2>Backend and automation</h2>
+  <p class="lead">Production-style services with FastAPI, PostgreSQL, Redis and RabbitMQ, plus the scrapers, OCR and AI pipelines that feed them.</p>
+  <p class="note">Projects marked private are client or company work. Code is available on request.</p>
+  <div class="grid" id="work-grid"></div>
+ </div>
+</section>
+
+<section id="data" class="band" style="background:var(--sea)">
+ <div class="wrap">
+  <h2>Data analysis and ML</h2>
+  <p class="lead">Power BI reports, market analysis and machine learning models, from raw data to a clear answer.</p>
+  <div class="grid" id="data-grid"></div>
+ </div>
+</section>
+
+<style>
+.tl{display:grid;gap:0;max-width:900px}
+.tl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.tl time{font-weight:700;color:var(--brown)}
+.tl h3{font-size:21px;margin-bottom:4px}
+.tl small{display:block;font-size:15px;color:var(--soft);margin-bottom:8px}
+.tl ul{margin:0;padding-left:18px}
+@media(max-width:620px){.tl div{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="experience" class="band">
+ <div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">From data center operations to building the data systems a Riyadh firm runs on.</p>
+  <div class="tl" id="tl"></div>
+ </div>
+</section>
+
+<style>
+.sk{background:var(--ink);color:var(--land)}
+.sk .lead{color:var(--sea)}
+.skg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.skg h3{font-size:18px;margin-bottom:10px;color:var(--sea)}
+.skg .tag{background:transparent;border:1px solid var(--soft);color:var(--land)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:48px;padding-top:32px;border-top:1px solid #ffffff33}
+.edu p{margin:4px 0 0}
+</style>
+<section id="skills" class="sk band">
+ <div class="wrap">
+  <h2>Skills</h2>
+  <p class="lead">The tools I reach for, grouped by the job they do.</p>
+  <div class="skg" id="skg"></div>
+  <div class="edu">
+   <div><h3>Education</h3><p>B.Sc. in Computer Science, Faculty of Computers and Artificial Intelligence, Helwan University, 2020–2024. Graduation project rated A+.</p></div>
+   <div><h3>Courses</h3><p>IBM Python for Data Science, AI and Development · DeepLearning.AI Supervised Machine Learning · DataCamp Python and SQL · Power BI (Udemy) · Data Analysis with Python (Coursera)</p></div>
+   <div><h3>Languages</h3><p>Arabic, native · English, professional working (B1/B2)</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.ct dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;font-size:17px}
+.ct dt{font-weight:700;color:var(--brown)}
+.ct dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:720px){.ct .wrap{grid-template-columns:1fr}}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line);text-align:center}
+</style>
+<section id="contact" class="ct band">
+ <div class="wrap">
+  <div>
+   <h2>Let's work together</h2>
+   <p class="lead" style="margin:0">Open to backend and data roles in Egypt and Saudi Arabia. Based in Cairo.</p>
+  </div>
+  <dl>
+   <dt>Email</dt><dd><a href="mailto:mostafa.mohamed20021974@gmail.com">mostafa.mohamed20021974@gmail.com</a></dd>
+   <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mostafa-mohamed-561633276">linkedin.com/in/mostafa-mohamed-561633276</a></dd>
+   <dt>GitHub</dt><dd><a href="https://github.com/Moelswhikhy22">github.com/Moelswhikhy22</a></dd>
+  </dl>
+ </div>
+</section>
+<footer>Mostafa Mohamed · Backend Python Developer &amp; Data Analyst</footer>
+
+<script>
+{
+const work=[
+ {feat:1,t:"Multi-Tenant WhatsApp Business Platform",p:"One backend that lets many companies, each split into groups and teams, run their WhatsApp Business conversations on the Meta Cloud API.",
+  b:["Tenant isolation with PostgreSQL row-level security and tenant-scoped repositories, covered by cross-tenant tests","Keycloak OIDC (PKCE, RS256 JWT) with 5 roles and resource-level policies","Conversation lifecycle with atomic claiming and presence-based reassignment","Transactional outbox, RabbitMQ retries and dead-letter queues, Idempotency-Key support","HMAC-verified Meta webhooks, signed outgoing webhooks with SSRF checks, secrets in Vault","Per-tenant rate limits, audit logs, Prometheus metrics and alerts, unit and integration tests"],
+  s:["FastAPI","PostgreSQL","Redis","RabbitMQ","Keycloak","Vault","Prometheus","Docker"],link:"https://github.com/Moelswhikhy22/whatsapp-platform"},
+ {t:"PDF Table Extractor",p:"A web app for accountants and auditors that turns text and scanned PDFs into clean Excel tables in minutes.",
+  b:["Template-based extractors for Saudi bank statements (Al Rajhi, SNB, Alinma, Albilad and more), card and utility statements, plus general PDF tables","FastAPI backend and Next.js frontend, Keycloak sign-in, Docker Compose","CI and deploy pipelines with GitHub Actions"],
+  s:["FastAPI","Next.js","PyMuPDF","pdfplumber","OCR","PostgreSQL"],priv:1},
+ {t:"AI Bookkeeping Extraction",p:"Pulls structured bookkeeping data out of large folders of invoices and documents using vision LLMs, then exports it to Excel.",
+  b:["Provider-agnostic layer over OpenAI and Gemini, normal and batch APIs, structured output","Inputs from OneDrive and rclone remotes, images staged in S3, retries and run tracking","Ansible deployment, scheduled DB backups, GitHub Actions CI"],
+  s:["FastAPI","OpenAI","Gemini","PostgreSQL","S3","Ansible"],priv:1},
+ {t:"Daily Updates & Data Collector",p:"Watches government portals and news sites for changes and alerts decision-makers, and collects company directories at scale.",
+  b:["29 monitor configs covering sources such as ZATCA, SAMA, CMA, Etimad and GOSI","Per-site content fingerprints (SHA-256) to detect real changes","Alerts by WhatsApp and email (SendGrid); streaming scrapers for Saudi business directories"],
+  s:["Python","Playwright","PostgreSQL","Alembic","WhatsApp API","SendGrid"],priv:1},
+ {t:"Arabic-Indic Digit OCR",p:"A specialised model for the most error-sensitive part of financial statements: the numbers.",
+  b:["Dataset of 300,000 digit images collected from bank statements","98% accuracy on Arabic-Indic digits"],
+  s:["Deep learning","Computer vision","Python"],priv:1},
+ {t:"Folder Summary Tool",p:"A Windows desktop app, opened from the right-click menu, that sizes up a folder before document work starts.",
+  b:["Counts files by type and PDF pages","Finds duplicate files and shows totals with and without them","Exports the summary to Excel; packaged as a single .exe"],
+  s:["Python","PySide6","PyMuPDF","openpyxl"],priv:1}
+];
+const data=[
+ {t:"Saudi Tenders Analysis Platform",p:"A web platform analysing 400,000+ Saudi tenders refreshed from official sources: most competitive sectors, average values and top bidders, with alerts by field.",s:["Python","SQL","Web app"],priv:1},
+ {t:"Saudi Market & Professional Services Analysis",p:"Analysis of the Saudi financial market and accounting, estate-administration and bankruptcy firms to find sector concentration and market gaps.",s:["Python","SQL"],priv:1},
+ {t:"Adidas Egypt Sales Dashboard",p:"Gross sales, net sales, discounts and quantity by city, product category and month, with interactive slicers.",s:["Power BI","Excel"],link:"https://github.com/Moelswhikhy22/Adidas-Egypt--Sales-dashboard"},
+ {t:"Wide World Importers Report",p:"Star-schema model of 26,000+ sales with sales, profit and drill-through pages by territory, customer, salesperson and product.",s:["Power BI","DAX","Power Query"],link:"https://github.com/Moelswhikhy22/WWI-World-Wide-Importers--dashboard"},
+ {t:"Udemy Courses Analysis",p:"3,682 courses cleaned and analysed: pricing, paid vs free, subscribers by subject and level, and publishing trends.",s:["Power BI","Power Query"],link:"https://github.com/Moelswhikhy22/Udemy-courses-dashboard"},
+ {t:"Data Professional Survey",p:"Salaries by role and country, favourite languages, job satisfaction and how hard it was to break into data.",s:["Power BI"],link:"https://github.com/Moelswhikhy22/Data-Professional-Survey-Analysis-Dashboard"},
+ {t:"Boston House Prices",p:"Random Forest, Gradient Boosting and XGBoost compared. XGBoost scored best: test R² 0.917, RMSE 2.76.",s:["scikit-learn","XGBoost","Pandas"],link:"https://github.com/Moelswhikhy22/Boston-house-prices-regression"},
+ {t:"Face Mask Detection",p:"Data preparation for a 3-class detector: parsing VOC annotations and visualising labelled faces.",s:["Python","Computer vision"],link:"https://github.com/Moelswhikhy22/face-mask-detection"}
+];
+const tl=[
+ {d:"Dec 2025 – now",t:"Python Developer & Data Analyst",o:"Sijil Acc · Riyadh, KSA",b:["Built a data collection system (Playwright, Beautiful Soup) for 400,000+ Saudi companies, replacing days of manual work","Built a 400,000+ tender database kept current from official sources, with alerts by the field an admin selects","Designed the Daily Updates service watching 20+ sites, with WhatsApp and email alerts to managers","Automated pipelines and reporting that cut report preparation from days to hours"]},
+ {d:"Oct 2024 – Dec 2025",t:"Military Service, Data Center Operations",o:"Egyptian Armed Forces",b:["One year of national service working in military data centers"]},
+ {d:"Jun – Sep 2024",t:"Data Analyst Intern",o:"BeNeshty Wear Store · Cairo",b:["Analysed sales data with SQL and automated data extraction","Built Excel reports and Power BI dashboards for sales and product performance"]},
+ {d:"Sep – Oct 2023",t:"Machine Learning Intern",o:"SYNC INTERN'S · Remote",b:["Three ML projects in Python, TensorFlow and OpenCV: face mask detection, house prices and sign language classification"]}
+];
+const sk=[
+ ["Backend",["Python","FastAPI","Pydantic","async SQLAlchemy","Alembic","REST / OpenAPI","asyncio","Webhooks"]],
+ ["Data stores & messaging",["PostgreSQL + RLS","Redis","RabbitMQ","Transactional outbox","S3"]],
+ ["Security",["Keycloak OIDC / OAuth 2.0","JWT RS256","RBAC","HMAC signing","HashiCorp Vault"]],
+ ["DevOps & quality",["Docker","GitHub Actions","Ansible","pytest","Prometheus","Ruff · MyPy"]],
+ ["Data & BI",["SQL","Pandas","NumPy","Power BI · DAX","Tableau","Excel","BigQuery","SSIS"]],
+ ["Automation, ML & AI",["Playwright","Beautiful Soup","OCR","OpenCV","scikit-learn","TensorFlow","OpenAI · Gemini APIs"]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tags=a=>a.map(x=>`<span class="tag">${esc(x)}</span>`).join('');
+const card=c=>{
+ const head=`${c.priv?'<span class="tag priv">Private</span>':''}<h3>${esc(c.t)}</h3><p>${esc(c.p)}</p>`;
+ const list=c.b?`<ul>${c.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+ const foot=`<div class="meta">${tags(c.s)}${c.link?`<div><a class="more" href="${c.link}">View on GitHub →</a></div>`:''}</div>`;
+ return c.feat?`<article class="card feat"><div>${head}<div class="meta">${tags(c.s)}<div><a class="more" href="${c.link}">View on GitHub →</a></div></div></div><div>${list}</div></article>`
+  :`<article class="card">${head}${list}${foot}</article>`;
+};
+document.getElementById('work-grid').innerHTML=work.map(card).join('');
+document.getElementById('data-grid').innerHTML=data.map(card).join('');
+document.getElementById('tl').innerHTML=tl.map(e=>`<div><time>${esc(e.d)}</time><section><h3>${esc(e.t)}</h3><small>${esc(e.o)}</small><ul>${e.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section></div>`).join('');
+document.getElementById('skg').innerHTML=sk.map(([h,a])=>`<div><h3>${esc(h)}</h3>${tags(a)}</div>`).join('');
+}
+</script>
+</body>
+</html>
